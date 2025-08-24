@@ -228,6 +228,7 @@ XCB_EXTENSION(DRI3, $have_sendmsg)
 XCB_EXTENSION(GE, no)
 XCB_EXTENSION(GLX, yes)
 XCB_EXTENSION(Present, yes)
+XCB_EXTENSION(Myextension, yes)
 XCB_EXTENSION(RandR, yes)
 XCB_EXTENSION(Record, yes)
 XCB_EXTENSION(Render, yes)
@@ -270,6 +271,7 @@ xcb-dri2.pc
 xcb-dri3.pc
 xcb-ge.pc
 xcb-glx.pc
+xcb-myextension.pc
 xcb-present.pc
 xcb-randr.pc
 xcb-record.pc
@@ -319,6 +321,7 @@ echo "    Dri2................: ${BUILD_DRI2}"
 echo "    Dri3................: ${BUILD_DRI3}"
 echo "    GenericEvent........: ${BUILD_GE}"
 echo "    Glx.................: ${BUILD_GLX}"
+echo "    Myextension.........: ${BUILD_MYEXTENSION}"
 echo "    Randr...............: ${BUILD_RANDR}"
 echo "    Record..............: ${BUILD_RECORD}"
 echo "    Render..............: ${BUILD_RENDER}"

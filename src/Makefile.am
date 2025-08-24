@@ -88,6 +88,14 @@ libxcb_glx_la_LIBADD = $(XCB_LIBS)
 nodist_libxcb_glx_la_SOURCES = glx.c glx.h
 endif
 
+EXTSOURCES += myextension.c
+if BUILD_MYEXTENSION
+lib_LTLIBRARIES += libxcb-myextension.la
+libxcb_myextension_la_LDFLAGS = -version-info 0:0:0 -no-undefined @lt_enable_auto_import@
+libxcb_myextension_la_LIBADD = $(XCB_LIBS)
+nodist_libxcb_myextension_la_SOURCES = myextension.c myextension.h
+endif
+
 EXTSOURCES += randr.c
 if BUILD_RANDR
 lib_LTLIBRARIES += libxcb-randr.la
